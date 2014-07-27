@@ -39,6 +39,6 @@ git push heroku master
 # Now all that's left to do is to set up your primary user.
 #
 heroku run rails console
-> User.hosted.create! domain: 'your.domain.name',
-    password: 'your new password', admin: true
+> User.hosted.create! domain: 'your.domain.name', \
+  password: 'your new password', admin: true
 ```
