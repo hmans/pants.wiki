@@ -1,5 +1,8 @@
 ``` bash
 # Clone the #pants repository to your local development machine.
+# Note that depending on the level of modifications you want to
+# perform, you may want to create your own fork of #pants first
+# and use that instead.
 #
 git clone https://github.com/hmans/pants.git
 cd pants
