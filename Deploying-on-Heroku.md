@@ -14,6 +14,10 @@ bundle install
 # Install the Heroku gem or Toolbelt. The gem always claims it's
 # been deprecated, but don't worry, it works fine.
 #
+# Note that you'll also have to create a Heroku account if you
+# haven't done so before. The Heroku gem will ask you for your
+# credentials once you start using it.
+#
 gem install heroku
 
 # Create a new Heroku app.
