@@ -16,11 +16,11 @@ gem install heroku
 #
 heroku create [appname]
 
-# Set a bunch of environment variables. You can generate secrets using `rake secret`.
+# Configure application secrets. Don't share these with anyone.
 #
-heroku config:set SECRET_KEY_BASE=<a secret key>
-heroku config:set DRAGONFLY_SECRET=<a secret key>
-heroku config:set API_TOKEN_SECRET=<a secret key>
+heroku config:set SECRET_KEY_BASE==`bin/rake secret`
+heroku config:set DRAGONFLY_SECRET==`bin/rake secret`
+heroku config:set API_TOKEN_SECRET==`bin/rake secret`
 
 # Finally, push the code to Heroku.
 #
