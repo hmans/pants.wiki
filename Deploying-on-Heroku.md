@@ -45,4 +45,6 @@ git push heroku master
 heroku run rails console
 > User.hosted.create! domain: 'your.domain.name', \
   password: 'your new password', admin: true
+
+# Done! I hope.
 ```
