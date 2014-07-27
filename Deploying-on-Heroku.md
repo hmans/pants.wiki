@@ -3,7 +3,7 @@
 #
 git clone https://github.com/hmans/pants.git
 
-# Install gem dependencies
+# Install gem dependencies.
 #
 bundle install
 
