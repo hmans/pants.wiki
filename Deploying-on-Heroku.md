@@ -49,6 +49,10 @@ heroku config:set S3_SECRET_ACCESS_KEY=<your secret access key>
 #
 git push heroku master
 
+# Now set up your database.
+#
+heroku run rake db:setup
+
 # Now all that's left to do is to set up your primary user.
 #
 heroku run rails console
