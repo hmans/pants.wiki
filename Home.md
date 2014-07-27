@@ -1,4 +1,4 @@
-## Hosting your own instance
+### Hosting your own instance
 
 * [[Deploying on Heroku]]
 * [[Deploying on DigitalOcean]]
