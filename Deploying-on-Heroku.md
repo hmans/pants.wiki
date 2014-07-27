@@ -16,6 +16,10 @@ gem install heroku
 #
 heroku create [appname]
 
+# If you're using your own domain name, add it to your app:
+#
+heroku domains:add <domain>
+
 # Configure application secrets. Don't share these with anyone.
 #
 heroku config:set SECRET_KEY_BASE==`bin/rake secret`
