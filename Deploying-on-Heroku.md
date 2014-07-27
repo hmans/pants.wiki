@@ -32,7 +32,12 @@ heroku config:set S3_BUCKET=pants
 heroku config:set S3_ACCESS_KEY_ID=<your access key ID>
 heroku config:set S3_SECRET_ACCESS_KEY=<your secret access key>
 
-# Finally, push the code to Heroku. Your #pants should now be running!
+# Push the code to Heroku.
 #
 git push heroku master
+
+# Now all that's left to do is to set up your primary user.
+#
+heroku run rails console
+> User.hosted.create! domain: 'your.domain.name', password: 'your new password', admin: true
 ```
