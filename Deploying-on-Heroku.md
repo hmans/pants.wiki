@@ -11,7 +11,8 @@ cd pants
 #
 bundle install
 
-# Install the Heroku gem or Toolbelt.
+# Install the Heroku gem or Toolbelt. The gem always claims it's
+# been deprecated, but don't worry, it works fine.
 #
 gem install heroku
 
