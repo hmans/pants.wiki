@@ -2,6 +2,7 @@
 # Clone the #pants repository to your local development machine.
 #
 git clone https://github.com/hmans/pants.git
+cd pants
 
 # Install gem dependencies.
 #
