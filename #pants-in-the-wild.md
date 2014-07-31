@@ -5,3 +5,4 @@ A list of #pants sites in the wild. Please feel free to add a link to your site.
 * http://pants.morgvom.org/
 * http://unisphe.re/
 * http://herestomwiththeweather.com
+* http://my-pants.herokuapp.com
