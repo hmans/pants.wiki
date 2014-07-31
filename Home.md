@@ -1,3 +1,7 @@
+#### The Basics
+
+* [[#pants in the wild]]; add your site!
+
 #### Hosting your own instance
 
 * [[Deploying on Heroku]]
