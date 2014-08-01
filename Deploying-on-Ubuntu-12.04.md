@@ -144,8 +144,13 @@ Most of the following instructions are blatantly copied from rbenv README's [ins
     > User.hosted.create! domain: '[domain-name]', password: '[password]', admin: true
     ~~~
 
-8. Fire up *#pants* vor the very first time. You'd be able to access *#pants* at `http://[domain-name]:3000`.
+8. Fire up *#pants* vor the very first time. You'd be able to access *#pants* at `http://[domain-name]:3000/`.
 
     ~~~ sh
     SECRET_KEY_BASE='[secret-key]' RAILS_ENV=production rails server -d
     ~~~
+
+### ToDo
+
+* Add instructions how to set up AWS S3.
+* Add some tips on how to proxy *#pants*.
