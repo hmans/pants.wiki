@@ -152,5 +152,7 @@ Most of the following instructions are blatantly copied from rbenv README's [ins
 
 ### ToDo
 
+Some things are left as an exercise to the reader. Here's what you can do to help:
+
 * Add instructions how to set up AWS S3.
 * Add some tips on how to proxy *#pants*.
