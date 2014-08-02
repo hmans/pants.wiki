@@ -32,6 +32,8 @@ heroku domains:add <domain>
 # Configure application secrets. Don't share these with anyone.
 #
 heroku config:set SECRET_KEY_BASE==`bin/rake secret`
+
+# The following two are optional (they will reuse SECRET_KEY_BASE if not set)
 heroku config:set DRAGONFLY_SECRET==`bin/rake secret`
 heroku config:set API_TOKEN_SECRET==`bin/rake secret`
 
