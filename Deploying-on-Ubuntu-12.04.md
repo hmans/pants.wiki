@@ -6,8 +6,6 @@
 
 Pants requires PostgreSQL 9.3 (or higher), but unfortunately, Ubuntu 12.04 (Precise) only :ship:'s with PostgreSQL 9.1. Having said that, the PostgreSQL development group [maintains an APT repository](https://wiki.postgresql.org/wiki/Apt) containing more recent versions that we're going to use.
 
-(If you are on Ubuntu 14.04 (Trusty Tahr) you only need to to `sudo apt-get install postgres-9.3` and you're done.)
-
 * Add the APT repository
 
     ~~~ sh
