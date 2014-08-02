@@ -12,3 +12,4 @@ A list of #pants sites in the wild. Please feel free to add a link to your site.
 * http://pants.jemu.name
 * http://jonasw.io
 * http://pants.fooforge.com/
+* http://borchers-media.de:3000/ (right now not able to create a redirect to a subdomain)
