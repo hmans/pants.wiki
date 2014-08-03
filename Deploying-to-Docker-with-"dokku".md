@@ -78,3 +78,45 @@ remote: HEAD is now at ef2c654... configure production database via environment.
 =====> Application deployed:
        http://PROJECT_NAME.YOUR_SERVER
 ```
+
+Well, your application is almost ready now. You should be able to open the given URL in your webbrowser - but there will be an error message...
+
+## set database and s3 credentials
+You need to configure pants with database and amazon s3 credentails bevore using the application. To do so, login to your dokku server and use the dokku commandline tool to configure the container environment:
+
+```
+$ dokku config:set hose \
+  S3_REGION="us-east-1" \
+  S3_BUCKET=YOUR_BUCKET_NAME \
+  S3_ACCESS_KEY_ID=YOUR_ACCESS_KEY_ID \
+  S3_SECRET_ACCESS_KEY=YOUR_SECRET_ACCESS_KEY \
+  PANTS_DATABASE_USERNAME=USERNAME \
+  PANTS_DATABASE_PASSWORD=PASSWORD \
+  PANTS_DATABASE_DB=pants_production \
+  PANTS_DATABASE_HOSTNAME=DATABASE_SERVER
+
+-----> Setting config vars and restarting hose
+S3_REGION:               "us-east-1"
+S3_BUCKET:               YOUR_BUCKET_NAME
+S3_ACCESS_KEY_ID:        YOUR_ACCESS_KEY_ID
+S3_SECRET_ACCESS_KEY:    YOUR_SECRET_ACCESS_KEY
+PANTS_DATABASE_USERNAME: USERNAME
+PANTS_DATABASE_PASSWORD: PASSWORD
+PANTS_DATABASE_DB:       PANTS_DATABASE
+PANTS_DATABASE_HOSTNAME: DATABASE_SERVER
+-----> Releasing hose ...
+-----> Release complete!
+-----> Deploying hose ...
+-----> Deploy complete!
+```
+
+Please provide valid data for S3 and database connections... :)
+
+## seed the database
+Login to your dokku server again and create a new container instance of your pants container and execute commands inside this container.
+
+```
+$ dokku run hose bash
+root@f39ba50fa77f:~# rake db:setup
+...
+```
