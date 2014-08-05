@@ -107,7 +107,7 @@ DATABASE_URL:            postgres://$USERNAME:$PASSWORD@$DATABASE_SERVER/$DATABA
 -----> Deploy complete!
 ```
 
-Please provide valid data for S3 and database connections... :)
+Adjust database and s3 credentials to suit your needs.
 
 ## seed the database
 Login to your dokku server again and create a new container instance of your pants container and execute commands inside this container.
