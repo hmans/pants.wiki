@@ -89,24 +89,18 @@ You need to configure pants with database and amazon s3 credentails bevore using
 
 ```
 $ dokku config:set hose \
-  S3_REGION="us-east-1" \
+  S3_REGION="s3-eu-west-1" \
   S3_BUCKET=YOUR_BUCKET_NAME \
   S3_ACCESS_KEY_ID=YOUR_ACCESS_KEY_ID \
   S3_SECRET_ACCESS_KEY=YOUR_SECRET_ACCESS_KEY \
-  PANTS_DATABASE_USERNAME=USERNAME \
-  PANTS_DATABASE_PASSWORD=PASSWORD \
-  PANTS_DATABASE_DB=pants_production \
-  PANTS_DATABASE_HOSTNAME=DATABASE_SERVER
+  DATABASE_URL="postgres://$USERNAME:$PASSWORD@$DATABASE_SERVER/$DATABASE_NAME"
 
 -----> Setting config vars and restarting hose
-S3_REGION:               "us-east-1"
+S3_REGION:               "s3-eu-west-1"
 S3_BUCKET:               YOUR_BUCKET_NAME
 S3_ACCESS_KEY_ID:        YOUR_ACCESS_KEY_ID
 S3_SECRET_ACCESS_KEY:    YOUR_SECRET_ACCESS_KEY
-PANTS_DATABASE_USERNAME: USERNAME
-PANTS_DATABASE_PASSWORD: PASSWORD
-PANTS_DATABASE_DB:       PANTS_DATABASE
-PANTS_DATABASE_HOSTNAME: DATABASE_SERVER
+DATABASE_URL:            postgres://$USERNAME:$PASSWORD@$DATABASE_SERVER/$DATABASE_NAME
 -----> Releasing hose ...
 -----> Release complete!
 -----> Deploying hose ...
