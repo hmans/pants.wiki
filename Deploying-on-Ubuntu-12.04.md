@@ -100,51 +100,57 @@ Most of the following instructions are blatantly copied from rbenv README's [ins
 
 ### Bootstrapping *#pants*
 
-1. Clone *#pants*.
+1. Install dependencies.
+
+    ~~~ sh
+    sudo apt-get install imagemagick
+    ~~~
+
+2. Clone *#pants*.
 
     ~~~ sh
     git clone https://github.com/hmans/pants.git
     ~~~
     
-2. Add `therubyracer` to the Gemfile as a dependency of [*execjs*](https://github.com/sstephenson/execjs).
+3. Add `therubyracer` to the Gemfile as a dependency of [*execjs*](https://github.com/sstephenson/execjs).
 
     ~~~ sh
     cd pants
     echo "gem 'therubyracer',  platforms: :ruby" >> Gemfile
     ~~~
 
-3. Install Gem dependencies.
+4. Install Gem dependencies.
 
     ~~~ sh
     bundle
     ~~~
 
-4. Generate a cryptographically secure secret key.
+5. Generate a cryptographically secure secret key.
 
     ~~~ sh
     rake secret
     ~~~
 
-5. Change the production database's user to the one you've created earlier.
+6. Change the production database's user to the one you've created earlier.
 
     ~~~ sh
     sed -i 's/username\:\ pants/username\:\ [username]/' config/database.yml
     ~~~
     
-6. Bootstrap the database.
+7. Bootstrap the database.
 
     ~~~ sh
     SECRET_KEY_BASE='[secret-key]' RAILS_ENV=production rake db:setup
     ~~~
 
-7. Create a *#pants* user.
+8. Create a *#pants* user.
 
     ~~~ sh
     rails console
     > User.hosted.create! domain: '[domain-name]', password: '[password]', admin: true
     ~~~
 
-8. Fire up *#pants* vor the very first time. You'd be able to access *#pants* at `http://[domain-name]:3000/`.
+9. Fire up *#pants* vor the very first time. You'd be able to access *#pants* at `http://[domain-name]:3000/`.
 
     ~~~ sh
     SECRET_KEY_BASE='[secret-key]' RAILS_ENV=production rails server -d
