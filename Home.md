@@ -7,6 +7,7 @@
 * [[Deploying on Heroku]]
 * [[Deploying on DigitalOcean]]
 * [[Deploying on Ubuntu 12.04]]
+* [[Deploying to Docker with dokku]]
 
 #### Development
 
