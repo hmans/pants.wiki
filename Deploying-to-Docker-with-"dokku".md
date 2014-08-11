@@ -10,10 +10,7 @@
 Please install [dokku](https://github.com/progrium/dokku) first, be sure that your docker, dokku and nginx setup works like needed.
 
 ## database
-To get pants working your need a working postgresql setup somehow reachable by your pants instance. Setup postgres with dokku is easy - see dokku documentation on [dokku plugins[1]](https://github.com/progrium/dokku/wiki/Plugins) and also checkout this [example on how to setup your rails app with postgres and dokku.](http://jipiboily.com/2013/install-dokku-postgresql-with-docker-for-your-rails-app-or-whatever-else-almost)
-
-[1]: https://github.com/progrium/dokku/wiki/Plugins
-[2]: http://jipiboily.com/2013/install-dokku-postgresql-with-docker-for-your-rails-app-or-whatever-else-almost
+To get pants working your need a working postgresql setup somehow reachable by your pants instance. Setup postgres with dokku is easy - see dokku documentation on [dokku plugins](https://github.com/progrium/dokku/wiki/Plugins) and also checkout this [example on how to setup your rails app with postgres and dokku.](http://jipiboily.com/2013/install-dokku-postgresql-with-docker-for-your-rails-app-or-whatever-else-almost)
 
 # configure pants
 ## clone and deploy
