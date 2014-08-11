@@ -110,10 +110,22 @@ DATABASE_URL:            postgres://$USERNAME:$PASSWORD@$DATABASE_SERVER/$DATABA
 Adjust database and s3 credentials to suit your needs.
 
 ## seed the database
-Login to your dokku server again and create a new container instance of your pants container and execute commands inside this container.
+Login to your dokku server again and create a new container instance of your pants container and execute commands inside this container. Unfortunately libreadline5 is missing in our new container, so to start rails console we first have to install this lib...
 
 ```
 $ dokku run hose bash
-root@f39ba50fa77f:~# rake db:setup
+root@95cb01f8d65f:~# apt-get update && apt-get -y install libreadline5
 ...
+root@95cb01f8d65f:~# rake db:setup
+...
+-- initialize_schema_migrations_table()
+   -> 0.0270s
+root@95cb01f8d65f:~# rails console
+Loading production environment (Rails 4.1.4)
+irb(main):001:0> User.hosted.create! domain: 'your_dokku_domain', \
+irb(main):002:0* password: 'your admin password', admin: true
+=> #<User id: 1, domain: "your_dokku_domain", display_name: "your_dokku_domain", password_digest: ".....", created_at: "2014-08-11 05:40:51", updated_at: "2014-08-11 05:40:51", locale: "en", url: "http://your_dokku_domain", hosted: true, gosquared_id: nil, image_uid: nil, google_analytics_id: nil, last_polled_at: nil, flair_uid: nil, admin: true, web_links: [], friends_visible: true>
 ```
+
+## finished
+
