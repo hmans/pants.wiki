@@ -1,6 +1,3 @@
-# this page is work in progress!
-***
-
 # What is dokku?
 > Docker powered mini-Heroku. The smallest PaaS implementation you've ever seen.
 [see dokku github repo](https://github.com/progrium/dokku)
