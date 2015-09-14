@@ -1,6 +1,6 @@
 #### The Basics
 
-[Test w00t]
+[[Test w00t]]
 
 * [[#pants in the wild]]; add your site!
 
