@@ -1,5 +1,7 @@
 #### The Basics
 
+[Test w00t]
+
 * [[#pants in the wild]]; add your site!
 
 #### Hosting your own instance
